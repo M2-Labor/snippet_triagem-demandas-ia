@@ -1,6 +1,7 @@
 # triagem-demandas-ia
 
 [![CI](https://github.com/M2-Labor/snippet_triagem-demandas-ia/actions/workflows/ci.yml/badge.svg)](https://github.com/M2-Labor/snippet_triagem-demandas-ia/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE) ![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white) ![Tests](https://img.shields.io/badge/tests-9%20passed-brightgreen)
 
 Triagem de demandas internas com **LLM estruturado**: classifica área,
 prioridade, resumo e confiança; valida o contrato; baixa confiança ou resposta
